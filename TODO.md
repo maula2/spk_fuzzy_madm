@@ -1,0 +1,7 @@
+- [x] Optimize the loop in modules/pages/hasil.php to find the best alternative using array_column for O(1) access
+- [x] Optimize the inner loop in the table to find alternative names using the indexed array
+- [x] Rename "mudules" directory to "modules"
+- [x] Update links in index.php to point to "modules" instead of "mudules"
+- [x] Fix database variable $skoneksi to $conn in modules/user/add.php (was using $skoneksi instead of $conn)
+- [x] Fix incomplete HTML tag in modules/kriteria/edit.php (added missing bobot input and submit button)
+- [x] Database variables in other files were already correct as $conn
